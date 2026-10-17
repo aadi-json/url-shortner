@@ -170,7 +170,7 @@ http://127.0.0.1:5000
 
 ## 👨‍💻 Author
 
-Built by **Manan ur Rehman**  
+Built by Aditya Gawande
 Learning by building real-world backend systems.
 
 ---
